@@ -1,8 +1,8 @@
-Predictions
+# Predictions
 
 Function tested: `getProducts(search)` in `src/CatalogModel.js`
 
-Predictions before running
+# Predictions before running
 
 1. Input: `""` (empty search)
 - Prediction: The function will return all 8 workshop records because no name filter is applied.
